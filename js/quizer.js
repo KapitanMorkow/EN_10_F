@@ -817,7 +817,8 @@ let en_2010_f = [
 	{
 		pack : EN_2010_F_PACK_2,
 		group : 'Iggy Azalea',
-		song : "Fancy (ft Charli XCX) (2014)"
+		song : "Fancy (ft Charli XCX) (2014)",
+		ignore : true
 	},
 	{
 		pack : EN_2010_F_PACK_2,
@@ -1006,6 +1007,16 @@ let en_2010_f = [
 		pack : EN_2010_F_PACK_1,
 		group : 'Selena Gomez',
 		song : "Love You Like a Love Song (ft The Scene) (2011)"
+	},
+	{
+		pack : EN_2010_F_PACK_2,
+		group : 'Charli XCX',
+		song : "Break the Rules (2014)"
+	},
+	{
+		pack : EN_2010_F_PACK_2,
+		group : 'Iggy Azalea',
+		song : "Work (2013)"
 	}
 ];
 
