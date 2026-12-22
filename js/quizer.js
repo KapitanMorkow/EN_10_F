@@ -1017,6 +1017,11 @@ let en_2010_f = [
 		pack : EN_2010_F_PACK_2,
 		group : 'Iggy Azalea',
 		song : "Work (2013)"
+	},
+	{
+		pack : EN_2010_F_PACK_3,
+		group : 'Idina Menzel',
+		song : "Let It Go (2013)"
 	}
 ];
 
